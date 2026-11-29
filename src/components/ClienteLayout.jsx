@@ -75,6 +75,7 @@ export default function ClienteLayout() {
             {sidebarCollapsed ? <ChevronRight size={17} /> : <ChevronLeft size={17} />}
           </button>
         </div>
+        <span className="workspace-label">Navegación</span>
         <nav className="main-nav" aria-label="Navegación principal">
           {navigation.map(({ label, to, icon: Icon, end }) => (
             <NavLink

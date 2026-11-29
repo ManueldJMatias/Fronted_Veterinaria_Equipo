@@ -18,9 +18,9 @@ export default function MisPagos() {
     <div className="interface-page">
       <PageHeader title="Mis pagos y recibos" description="Consulta el estado de tus órdenes y descarga los recibos disponibles." />
       <div className="payment-metrics">
-        <article><span className="metric-icon pending"><CreditCard size={17} /></span><div><small>Pendientes</small><strong>1 orden</strong></div></article>
-        <article><span className="metric-icon paid"><ReceiptText size={17} /></span><div><small>Pagadas</small><strong>8 órdenes</strong></div></article>
-        <article><span className="metric-icon total">$</span><div><small>Saldo pendiente</small><strong>$850.00</strong></div></article>
+        <article><span className="metric-icon pending"><CreditCard size={17} /></span><div><small>Pendientes</small><strong>1</strong></div></article>
+        <article><span className="metric-icon paid"><ReceiptText size={17} /></span><div><small>Pagadas</small><strong>8</strong></div></article>
+        <article><span className="metric-icon total">$</span><div><small>Total del mes</small><strong>$1,240</strong></div></article>
       </div>
       <div className="filter-toolbar">
         <label className="filter-select">Estado<select onChange={(event) => setFilter(event.target.value)} value={filter}><option value="TODAS">Todas las órdenes</option><option>PENDIENTE</option><option>PAGADA</option><option>CANCELADA</option></select></label>
